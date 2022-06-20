@@ -1,6 +1,8 @@
 ## Android
 
-Download the [Android app](https://github.com/KRTirtho/spotube/releases/latest/download/Spotube-android-all-arch.apk) & then install it on your Android smartphone/tablet 
+[<img width='240' alt='Android Download' src='https://user-images.githubusercontent.com/61944859/174589876-bace24c0-b3fd-4c4a-bdb4-6fa82b5853ec.png'/>][fdroid-dlink]
+
+Or, download the [Android app](https://github.com/KRTirtho/spotube/releases/latest/download/Spotube-android-all-arch.apk) & then install it on your Android smartphone/tablet 
 
 ## Windows
 
@@ -53,3 +55,5 @@ $ flatpak install flathub com.github.KRTirtho.Spotube
 
 ## Mac OS
 Download the [Mac OS Disk Image (.dmg) file](https://github.com/KRTirtho/spotube/releases/latest/download/Spotube-macos-x86_64.dmg) from the release & follow along the setup wizard
+
+[fdroid-dlink]: https://f-droid.org/uk/packages/oss.krtirtho.spotube/index.html
